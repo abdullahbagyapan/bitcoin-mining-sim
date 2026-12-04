@@ -4,6 +4,10 @@ An interactive, single-stage **Bitcoin Mining & Proof-of-Work Visual Simulator**
 
 Unlike mock demos, every hash, Merkle root, target comparison, and block verification executes **authentic Bitcoin cryptography** directly in your browser—with zero faked hashes—while letting you step calmly through one focused stage at a time.
 
+<p align="center">
+  <img src="assets/demo.gif" alt="Bitcoin Mining & Proof-of-Work Visual Simulation Demo" />
+</p>
+
 ---
 
 ## Cryptographic Authenticity
