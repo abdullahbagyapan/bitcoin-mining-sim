@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bitcoin Mining &amp; Proof-of-Work Visual Simulation</title>
+    <meta
+      name="description"
+      content="Interactive Bitcoin Mining & Proof-of-Work simulator executing real FIPS 180-4 Double SHA-256, authentic 80-byte block headers, Merkle SPV proofs, and hop-by-hop P2P verification."
+    />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f8fafc" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#050810" />
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Bitcoin Mining & Proof-of-Work Visual Simulation" />
+    <meta
+      property="og:description"
+      content="Trace a Bitcoin transaction step-by-step from Mempool to Merkle Tree, 80-Byte Header, real Double SHA-256 Proof-of-Work, P2P verification, and Blockchain linkage."
+    />
+
+    <!-- Favicon & App Icons -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+
+    <!-- FOUC-free OS Theme Initialization -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('btc-sim-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased transition-colors duration-200 selection:bg-cyan-500/25 selection:text-cyan-900 dark:bg-obsidian-950 dark:text-slate-100 dark:selection:text-cyan-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

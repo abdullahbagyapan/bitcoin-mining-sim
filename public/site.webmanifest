@@ -1,0 +1,22 @@
+{
+  "name": "Bitcoin Mining & Proof-of-Work Visual Simulation",
+  "short_name": "Bitcoin Mining",
+  "description": "Interactive Bitcoin Mining & Proof-of-Work simulator executing real Double SHA-256, Merkle trees, and P2P verification.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#050810",
+  "theme_color": "#06b6d4",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
