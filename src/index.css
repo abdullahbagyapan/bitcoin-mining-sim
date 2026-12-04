@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scrollbar-gutter: stable;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  .font-mono {
+    font-variant-numeric: tabular-nums;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 #f1f5f9;
+  }
+
+  .dark * {
+    scrollbar-color: #1e293b #090e1a;
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #f1f5f9;
+  }
+
+  .dark *::-webkit-scrollbar-track {
+    background: #090e1a;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 9999px;
+  }
+
+  .dark *::-webkit-scrollbar-thumb {
+    background-color: #1e293b;
+  }
+}
+
+.bg-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.dark .bg-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(30, 41, 59, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 41, 59, 0.22) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Custom sleek range sliders (Light + Dark) */
+input[type='range'].sim-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range'].sim-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: #cbd5e1;
+}
+
+.dark input[type='range'].sim-slider::-webkit-slider-runnable-track {
+  background: #1e293b;
+}
+
+input[type='range'].sim-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 15px;
+  height: 15px;
+  margin-top: -4.5px;
+  border-radius: 9999px;
+  background: #0284c7;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 6px rgba(2, 132, 199, 0.45);
+  transition: transform 0.12s ease;
+}
+
+.dark input[type='range'].sim-slider::-webkit-slider-thumb {
+  background: #06b6d4;
+  border: 2px solid #090e1a;
+  box-shadow: 0 0 10px rgba(6, 182, 212, 0.65);
+}
+
+input[type='range'].sim-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type='range'].sim-slider-amber::-webkit-slider-thumb {
+  background: #d97706;
+  box-shadow: 0 1px 8px rgba(217, 119, 6, 0.45);
+}
+
+.dark input[type='range'].sim-slider-amber::-webkit-slider-thumb {
+  background: #f59e0b;
+  box-shadow: 0 0 10px rgba(245, 158, 11, 0.65);
+}
